@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T17:55:25.922Z",
+  "generatedAt": "2026-11-30T22:40:05.202Z",
   "dynamicKinds": [
     "president",
     "vicePresident",
@@ -23,28 +23,28 @@
       "source": "whitehouse.gov",
       "sourceUrl": "https://www.whitehouse.gov/administration/",
       "confidence": "official",
-      "verifiedAt": "2026-11-29T17:55:25.922Z"
+      "verifiedAt": "2026-11-30T22:40:05.202Z"
     },
     "vicePresident": {
       "value": "JD Vance",
       "source": "whitehouse.gov",
       "sourceUrl": "https://www.whitehouse.gov/administration/",
       "confidence": "official",
-      "verifiedAt": "2026-11-29T17:55:25.922Z"
+      "verifiedAt": "2026-11-30T22:40:05.202Z"
     },
     "speaker": {
       "value": "Mike Johnson",
       "source": "house.gov",
       "sourceUrl": "https://www.house.gov/leadership",
       "confidence": "official",
-      "verifiedAt": "2026-11-29T17:55:25.922Z"
+      "verifiedAt": "2026-11-30T22:40:05.202Z"
     },
     "chiefJustice": {
       "value": "John G. Roberts, Jr.",
       "source": "supremecourt.gov",
       "sourceUrl": "https://www.supremecourt.gov/about/biographies.aspx",
       "confidence": "official",
-      "verifiedAt": "2026-11-29T17:55:25.922Z"
+      "verifiedAt": "2026-11-30T22:40:05.202Z"
     }
   },
   "states": {
@@ -3994,16 +3994,16 @@
       "governor": "Kevin Stitt",
       "governorSource": "nga.org",
       "senators": [
-        "Alan Armstrong",
+        "Kevin Hern",
         "James Lankford"
       ],
       "senatorsDetail": [
         {
-          "name": "Alan Armstrong",
-          "officialName": "Alan Armstrong",
-          "lastName": "Armstrong",
+          "name": "Kevin Hern",
+          "officialName": "Kevin Hern",
+          "lastName": "Hern",
           "party": "R",
-          "bioguideId": "A000383"
+          "bioguideId": "H001082"
         },
         {
           "name": "James Lankford",
@@ -5811,13 +5811,13 @@
       }
     ],
     "sourceLastOk": {
-      "house.gov/leadership": "2026-11-29T17:55:25.922Z",
-      "whitehouse.gov": "2026-11-29T17:55:25.922Z",
-      "supremecourt.gov": "2026-11-29T17:55:25.922Z",
-      "clerk.house.gov": "2026-11-29T17:55:25.922Z",
-      "senate.gov": "2026-11-29T17:55:25.922Z",
-      "nga.org": "2026-11-29T17:55:25.922Z",
-      "zip-districts crosswalk": "2026-11-29T17:55:25.922Z"
+      "house.gov/leadership": "2026-11-30T22:40:05.202Z",
+      "whitehouse.gov": "2026-11-30T22:40:05.202Z",
+      "supremecourt.gov": "2026-11-30T22:40:05.202Z",
+      "clerk.house.gov": "2026-11-30T22:40:05.202Z",
+      "senate.gov": "2026-11-30T22:40:05.202Z",
+      "nga.org": "2026-11-30T22:40:05.202Z",
+      "zip-districts crosswalk": "2026-11-30T22:40:05.202Z"
     },
     "warnings": [],
     "errors": [],
