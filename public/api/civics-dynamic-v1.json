@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T06:58:51.136Z",
+  "generatedAt": "2026-12-03T11:40:54.393Z",
   "dynamicKinds": [
     "president",
     "vicePresident",
@@ -23,28 +23,28 @@
       "source": "whitehouse.gov",
       "sourceUrl": "https://www.whitehouse.gov/administration/",
       "confidence": "official",
-      "verifiedAt": "2026-12-02T06:58:51.136Z"
+      "verifiedAt": "2026-12-03T11:40:54.393Z"
     },
     "vicePresident": {
       "value": "JD Vance",
       "source": "whitehouse.gov",
       "sourceUrl": "https://www.whitehouse.gov/administration/",
       "confidence": "official",
-      "verifiedAt": "2026-12-02T06:58:51.136Z"
+      "verifiedAt": "2026-12-03T11:40:54.393Z"
     },
     "speaker": {
       "value": "Mike Johnson",
       "source": "house.gov",
       "sourceUrl": "https://www.house.gov/leadership",
       "confidence": "official",
-      "verifiedAt": "2026-12-02T06:58:51.136Z"
+      "verifiedAt": "2026-12-03T11:40:54.393Z"
     },
     "chiefJustice": {
       "value": "John G. Roberts, Jr.",
       "source": "supremecourt.gov",
       "sourceUrl": "https://www.supremecourt.gov/about/biographies.aspx",
       "confidence": "official",
-      "verifiedAt": "2026-12-02T06:58:51.136Z"
+      "verifiedAt": "2026-12-03T11:40:54.393Z"
     }
   },
   "states": {
@@ -4015,7 +4015,7 @@
       ],
       "senatorsSource": "senate.gov",
       "representatives": {
-        "1": "Kevin Hern",
+        "1": "Mark Tedford",
         "2": "Josh Brecheen",
         "3": "Frank Lucas",
         "4": "Tom Cole",
@@ -4024,11 +4024,11 @@
       "representativesDetail": {
         "1": {
           "district": 1,
-          "name": "Kevin Hern",
-          "officialName": "Kevin Hern",
-          "lastName": "Hern",
+          "name": "Mark Tedford",
+          "officialName": "Mark Tedford",
+          "lastName": "Tedford",
           "party": "R",
-          "bioguideId": "H001082"
+          "bioguideId": "T000493"
         },
         "2": {
           "district": 2,
@@ -5811,13 +5811,13 @@
       }
     ],
     "sourceLastOk": {
-      "house.gov/leadership": "2026-12-02T06:58:51.136Z",
-      "whitehouse.gov": "2026-12-02T06:58:51.136Z",
-      "supremecourt.gov": "2026-12-02T06:58:51.136Z",
-      "clerk.house.gov": "2026-12-02T06:58:51.136Z",
-      "senate.gov": "2026-12-02T06:58:51.136Z",
-      "nga.org": "2026-12-02T06:58:51.136Z",
-      "zip-districts crosswalk": "2026-12-02T06:58:51.136Z"
+      "house.gov/leadership": "2026-12-03T11:40:54.393Z",
+      "whitehouse.gov": "2026-12-03T11:40:54.393Z",
+      "supremecourt.gov": "2026-12-03T11:40:54.393Z",
+      "clerk.house.gov": "2026-12-03T11:40:54.393Z",
+      "senate.gov": "2026-12-03T11:40:54.393Z",
+      "nga.org": "2026-12-03T11:40:54.393Z",
+      "zip-districts crosswalk": "2026-12-03T11:40:54.393Z"
     },
     "warnings": [],
     "errors": [],
