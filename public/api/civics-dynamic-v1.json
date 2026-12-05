@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:03:28.943Z",
+  "generatedAt": "2026-12-05T18:05:21.058Z",
   "dynamicKinds": [
     "president",
     "vicePresident",
@@ -23,28 +23,28 @@
       "source": "whitehouse.gov",
       "sourceUrl": "https://www.whitehouse.gov/administration/",
       "confidence": "official",
-      "verifiedAt": "2026-12-04T18:03:28.943Z"
+      "verifiedAt": "2026-12-05T18:05:21.058Z"
     },
     "vicePresident": {
       "value": "JD Vance",
       "source": "whitehouse.gov",
       "sourceUrl": "https://www.whitehouse.gov/administration/",
       "confidence": "official",
-      "verifiedAt": "2026-12-04T18:03:28.943Z"
+      "verifiedAt": "2026-12-05T18:05:21.058Z"
     },
     "speaker": {
       "value": "Mike Johnson",
       "source": "house.gov",
       "sourceUrl": "https://www.house.gov/leadership",
       "confidence": "official",
-      "verifiedAt": "2026-12-04T18:03:28.943Z"
+      "verifiedAt": "2026-12-05T18:05:21.058Z"
     },
     "chiefJustice": {
       "value": "John G. Roberts, Jr.",
       "source": "supremecourt.gov",
       "sourceUrl": "https://www.supremecourt.gov/about/biographies.aspx",
       "confidence": "official",
-      "verifiedAt": "2026-12-04T18:03:28.943Z"
+      "verifiedAt": "2026-12-05T18:05:21.058Z"
     }
   },
   "states": {
@@ -426,7 +426,7 @@
         "31": "Gilbert Cisneros",
         "32": "Brad Sherman",
         "33": "Pete Aguilar",
-        "34": "Jimmy Gomez",
+        "34": null,
         "35": "Norma Torres",
         "36": "Ted Lieu",
         "37": "Sydney Kamlager-Dove",
@@ -713,11 +713,8 @@
         },
         "34": {
           "district": 34,
-          "name": "Jimmy Gomez",
-          "officialName": "Jimmy Gomez",
-          "lastName": "Gomez",
-          "party": "D",
-          "bioguideId": "G000585"
+          "name": null,
+          "vacant": true
         },
         "35": {
           "district": 35,
@@ -5811,18 +5808,18 @@
       }
     ],
     "sourceLastOk": {
-      "house.gov/leadership": "2026-12-04T18:03:28.943Z",
-      "whitehouse.gov": "2026-12-04T18:03:28.943Z",
-      "supremecourt.gov": "2026-12-04T18:03:28.943Z",
-      "clerk.house.gov": "2026-12-04T18:03:28.943Z",
-      "senate.gov": "2026-12-04T18:03:28.943Z",
-      "nga.org": "2026-12-04T18:03:28.943Z",
-      "zip-districts crosswalk": "2026-12-04T18:03:28.943Z"
+      "house.gov/leadership": "2026-12-05T18:05:21.058Z",
+      "whitehouse.gov": "2026-12-05T18:05:21.058Z",
+      "supremecourt.gov": "2026-12-05T18:05:21.058Z",
+      "clerk.house.gov": "2026-12-05T18:05:21.058Z",
+      "senate.gov": "2026-12-05T18:05:21.058Z",
+      "nga.org": "2026-12-05T18:05:21.058Z",
+      "zip-districts crosswalk": "2026-12-05T18:05:21.058Z"
     },
     "warnings": [],
     "errors": [],
     "notices": [
-      "2 House seat(s) currently vacant; published as vacancies",
+      "3 House seat(s) currently vacant; published as vacancies",
       "ZIP crosswalk: 33852 ZIPs, 7299 spanning more than one district (21.6%)"
     ],
     "ok": true
