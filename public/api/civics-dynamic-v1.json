@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T17:56:21.602Z",
+  "generatedAt": "2026-12-07T22:56:47.433Z",
   "dynamicKinds": [
     "president",
     "vicePresident",
@@ -23,28 +23,28 @@
       "source": "whitehouse.gov",
       "sourceUrl": "https://www.whitehouse.gov/administration/",
       "confidence": "official",
-      "verifiedAt": "2026-12-06T17:56:21.602Z"
+      "verifiedAt": "2026-12-07T22:56:47.433Z"
     },
     "vicePresident": {
       "value": "JD Vance",
       "source": "whitehouse.gov",
       "sourceUrl": "https://www.whitehouse.gov/administration/",
       "confidence": "official",
-      "verifiedAt": "2026-12-06T17:56:21.602Z"
+      "verifiedAt": "2026-12-07T22:56:47.433Z"
     },
     "speaker": {
       "value": "Mike Johnson",
       "source": "house.gov",
       "sourceUrl": "https://www.house.gov/leadership",
       "confidence": "official",
-      "verifiedAt": "2026-12-06T17:56:21.602Z"
+      "verifiedAt": "2026-12-07T22:56:47.433Z"
     },
     "chiefJustice": {
       "value": "John G. Roberts, Jr.",
       "source": "supremecourt.gov",
       "sourceUrl": "https://www.supremecourt.gov/about/biographies.aspx",
       "confidence": "official",
-      "verifiedAt": "2026-12-06T17:56:21.602Z"
+      "verifiedAt": "2026-12-07T22:56:47.433Z"
     }
   },
   "states": {
@@ -146,7 +146,7 @@
     "AK": {
       "name": "Alaska",
       "capital": "Juneau",
-      "governor": "Mike Dunleavy",
+      "governor": "Jonathan Kreiss-Tomkins",
       "governorSource": "nga.org",
       "senators": [
         "Lisa Murkowski",
@@ -5808,13 +5808,13 @@
       }
     ],
     "sourceLastOk": {
-      "house.gov/leadership": "2026-12-06T17:56:21.602Z",
-      "whitehouse.gov": "2026-12-06T17:56:21.602Z",
-      "supremecourt.gov": "2026-12-06T17:56:21.602Z",
-      "clerk.house.gov": "2026-12-06T17:56:21.602Z",
-      "senate.gov": "2026-12-06T17:56:21.602Z",
-      "nga.org": "2026-12-06T17:56:21.602Z",
-      "zip-districts crosswalk": "2026-12-06T17:56:21.602Z"
+      "house.gov/leadership": "2026-12-07T22:56:47.433Z",
+      "whitehouse.gov": "2026-12-07T22:56:47.433Z",
+      "supremecourt.gov": "2026-12-07T22:56:47.433Z",
+      "clerk.house.gov": "2026-12-07T22:56:47.433Z",
+      "senate.gov": "2026-12-07T22:56:47.433Z",
+      "nga.org": "2026-12-07T22:56:47.433Z",
+      "zip-districts crosswalk": "2026-12-07T22:56:47.433Z"
     },
     "warnings": [],
     "errors": [],
