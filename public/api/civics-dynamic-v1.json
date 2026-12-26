@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T16:38:13.877Z",
+  "generatedAt": "2026-12-26T15:43:41.733Z",
   "dynamicKinds": [
     "president",
     "vicePresident",
@@ -23,28 +23,28 @@
       "source": "whitehouse.gov",
       "sourceUrl": "https://www.whitehouse.gov/administration/",
       "confidence": "official",
-      "verifiedAt": "2026-12-25T16:38:13.877Z"
+      "verifiedAt": "2026-12-26T15:43:41.733Z"
     },
     "vicePresident": {
       "value": "JD Vance",
       "source": "whitehouse.gov",
       "sourceUrl": "https://www.whitehouse.gov/administration/",
       "confidence": "official",
-      "verifiedAt": "2026-12-25T16:38:13.877Z"
+      "verifiedAt": "2026-12-26T15:43:41.733Z"
     },
     "speaker": {
       "value": "Mike Johnson",
       "source": "house.gov",
       "sourceUrl": "https://www.house.gov/leadership",
       "confidence": "official",
-      "verifiedAt": "2026-12-25T16:38:13.877Z"
+      "verifiedAt": "2026-12-26T15:43:41.733Z"
     },
     "chiefJustice": {
       "value": "John G. Roberts, Jr.",
       "source": "supremecourt.gov",
       "sourceUrl": "https://www.supremecourt.gov/about/biographies.aspx",
       "confidence": "official",
-      "verifiedAt": "2026-12-25T16:38:13.877Z"
+      "verifiedAt": "2026-12-26T15:43:41.733Z"
     }
   },
   "states": {
@@ -5808,13 +5808,13 @@
       }
     ],
     "sourceLastOk": {
-      "house.gov/leadership": "2026-12-25T16:38:13.877Z",
-      "whitehouse.gov": "2026-12-25T16:38:13.877Z",
-      "supremecourt.gov": "2026-12-25T16:38:13.877Z",
-      "clerk.house.gov": "2026-12-25T16:38:13.877Z",
-      "senate.gov": "2026-12-25T16:38:13.877Z",
-      "nga.org": "2026-12-25T16:38:13.877Z",
-      "zip-districts crosswalk": "2026-12-25T16:38:13.877Z"
+      "house.gov/leadership": "2026-12-26T15:43:41.733Z",
+      "whitehouse.gov": "2026-12-26T15:43:41.733Z",
+      "supremecourt.gov": "2026-12-26T15:43:41.733Z",
+      "clerk.house.gov": "2026-12-26T15:43:41.733Z",
+      "senate.gov": "2026-12-26T15:43:41.733Z",
+      "nga.org": "2026-12-26T15:43:41.733Z",
+      "zip-districts crosswalk": "2026-12-26T15:43:41.733Z"
     },
     "warnings": [],
     "errors": [],
