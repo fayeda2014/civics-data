@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T16:17:46.446Z",
+  "generatedAt": "2026-12-28T20:05:53.425Z",
   "dynamicKinds": [
     "president",
     "vicePresident",
@@ -23,28 +23,28 @@
       "source": "whitehouse.gov",
       "sourceUrl": "https://www.whitehouse.gov/administration/",
       "confidence": "official",
-      "verifiedAt": "2026-12-27T16:17:46.446Z"
+      "verifiedAt": "2026-12-28T20:05:53.425Z"
     },
     "vicePresident": {
       "value": "JD Vance",
       "source": "whitehouse.gov",
       "sourceUrl": "https://www.whitehouse.gov/administration/",
       "confidence": "official",
-      "verifiedAt": "2026-12-27T16:17:46.446Z"
+      "verifiedAt": "2026-12-28T20:05:53.425Z"
     },
     "speaker": {
       "value": "Mike Johnson",
       "source": "house.gov",
       "sourceUrl": "https://www.house.gov/leadership",
       "confidence": "official",
-      "verifiedAt": "2026-12-27T16:17:46.446Z"
+      "verifiedAt": "2026-12-28T20:05:53.425Z"
     },
     "chiefJustice": {
       "value": "John G. Roberts, Jr.",
       "source": "supremecourt.gov",
       "sourceUrl": "https://www.supremecourt.gov/about/biographies.aspx",
       "confidence": "official",
-      "verifiedAt": "2026-12-27T16:17:46.446Z"
+      "verifiedAt": "2026-12-28T20:05:53.425Z"
     }
   },
   "states": {
@@ -893,7 +893,7 @@
         "1": "Diana DeGette",
         "2": "Joe Neguse",
         "3": "Jeff Hurd",
-        "4": "Lauren Boebert",
+        "4": null,
         "5": "Jeff Crank",
         "6": "Jason Crow",
         "7": "Brittany Pettersen",
@@ -926,11 +926,8 @@
         },
         "4": {
           "district": 4,
-          "name": "Lauren Boebert",
-          "officialName": "Lauren Boebert",
-          "lastName": "Boebert",
-          "party": "R",
-          "bioguideId": "B000825"
+          "name": null,
+          "vacant": true
         },
         "5": {
           "district": 5,
@@ -5808,18 +5805,18 @@
       }
     ],
     "sourceLastOk": {
-      "house.gov/leadership": "2026-12-27T16:17:46.446Z",
-      "whitehouse.gov": "2026-12-27T16:17:46.446Z",
-      "supremecourt.gov": "2026-12-27T16:17:46.446Z",
-      "clerk.house.gov": "2026-12-27T16:17:46.446Z",
-      "senate.gov": "2026-12-27T16:17:46.446Z",
-      "nga.org": "2026-12-27T16:17:46.446Z",
-      "zip-districts crosswalk": "2026-12-27T16:17:46.446Z"
+      "house.gov/leadership": "2026-12-28T20:05:53.425Z",
+      "whitehouse.gov": "2026-12-28T20:05:53.425Z",
+      "supremecourt.gov": "2026-12-28T20:05:53.425Z",
+      "clerk.house.gov": "2026-12-28T20:05:53.425Z",
+      "senate.gov": "2026-12-28T20:05:53.425Z",
+      "nga.org": "2026-12-28T20:05:53.425Z",
+      "zip-districts crosswalk": "2026-12-28T20:05:53.425Z"
     },
     "warnings": [],
     "errors": [],
     "notices": [
-      "3 House seat(s) currently vacant; published as vacancies",
+      "4 House seat(s) currently vacant; published as vacancies",
       "ZIP crosswalk: 33852 ZIPs, 7299 spanning more than one district (21.6%)"
     ],
     "ok": true
