@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T17:31:04.732Z",
+  "generatedAt": "2027-01-02T16:21:06.448Z",
   "dynamicKinds": [
     "president",
     "vicePresident",
@@ -23,28 +23,28 @@
       "source": "whitehouse.gov",
       "sourceUrl": "https://www.whitehouse.gov/administration/",
       "confidence": "official",
-      "verifiedAt": "2027-01-01T17:31:04.732Z"
+      "verifiedAt": "2027-01-02T16:21:06.448Z"
     },
     "vicePresident": {
       "value": "JD Vance",
       "source": "whitehouse.gov",
       "sourceUrl": "https://www.whitehouse.gov/administration/",
       "confidence": "official",
-      "verifiedAt": "2027-01-01T17:31:04.732Z"
+      "verifiedAt": "2027-01-02T16:21:06.448Z"
     },
     "speaker": {
       "value": "Mike Johnson",
       "source": "house.gov",
       "sourceUrl": "https://www.house.gov/leadership",
       "confidence": "official",
-      "verifiedAt": "2027-01-01T17:31:04.732Z"
+      "verifiedAt": "2027-01-02T16:21:06.448Z"
     },
     "chiefJustice": {
       "value": "John G. Roberts, Jr.",
       "source": "supremecourt.gov",
       "sourceUrl": "https://www.supremecourt.gov/about/biographies.aspx",
       "confidence": "official",
-      "verifiedAt": "2027-01-01T17:31:04.732Z"
+      "verifiedAt": "2027-01-02T16:21:06.448Z"
     }
   },
   "states": {
@@ -2500,7 +2500,7 @@
     "MI": {
       "name": "Michigan",
       "capital": "Lansing",
-      "governor": "Gretchen Whitmer",
+      "governor": "Jocelyn Benson",
       "governorSource": "nga.org",
       "senators": [
         "Gary Peters",
@@ -3292,7 +3292,7 @@
     "NM": {
       "name": "New Mexico",
       "capital": "Santa Fe",
-      "governor": "Michelle Lujan Grisham",
+      "governor": "Deb Haaland",
       "governorSource": "nga.org",
       "senators": [
         "Martin Heinrich",
@@ -5805,13 +5805,13 @@
       }
     ],
     "sourceLastOk": {
-      "house.gov/leadership": "2027-01-01T17:31:04.732Z",
-      "whitehouse.gov": "2027-01-01T17:31:04.732Z",
-      "supremecourt.gov": "2027-01-01T17:31:04.732Z",
-      "clerk.house.gov": "2027-01-01T17:31:04.732Z",
-      "senate.gov": "2027-01-01T17:31:04.732Z",
-      "nga.org": "2027-01-01T17:31:04.732Z",
-      "zip-districts crosswalk": "2027-01-01T17:31:04.732Z"
+      "house.gov/leadership": "2027-01-02T16:21:06.448Z",
+      "whitehouse.gov": "2027-01-02T16:21:06.448Z",
+      "supremecourt.gov": "2027-01-02T16:21:06.448Z",
+      "clerk.house.gov": "2027-01-02T16:21:06.448Z",
+      "senate.gov": "2027-01-02T16:21:06.448Z",
+      "nga.org": "2027-01-02T16:21:06.448Z",
+      "zip-districts crosswalk": "2027-01-02T16:21:06.448Z"
     },
     "warnings": [],
     "errors": [],
